@@ -1,0 +1,21 @@
+/* ReactFlow dark theme overrides */
+.react-flow__controls, .react-flow__minimap, .react-flow__panel {
+  background: #23272f !important;
+  color: #e0e0e0 !important;
+  fill: #e0e0e0 !important;
+  border-color: #444 !important;
+}
+.react-flow__controls-button {
+  background: #23272f !important;
+  color: #e0e0e0 !important;
+  fill: #e0e0e0 !important;
+  border-color: #444 !important;
+}
+.react-flow__controls-button svg {
+  fill: #e0e0e0 !important;
+}
+.react-flow__node {
+  background: #23272f !important;
+  color: #e0e0e0 !important;
+  border-color: #444 !important;
+}
