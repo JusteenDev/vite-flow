@@ -33,7 +33,7 @@ Example (`vite.config.js`):
 ```js
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
-import flowPlugin from "./flow/index.js"; // adjust path as required
+import flowPlugin from "flow";
 
 export default defineConfig({
   plugins: [react(), flowPlugin()],
